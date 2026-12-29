@@ -8,24 +8,44 @@
         "gitHub": "github.com/dev-JosephSuvak",
         "calendly": "https://calendly.com/rjsuvakjr/interview",
         "location": "East Texas (Houston / Austin / Dallas) | Remote",
-        "summary": "QA and software engineering lead with deep full-stack experience across enterprise modernization, API delivery, and regulated healthcare systems. Proven success driving automation-first quality practices, improving defect prevention, and strengthening release readiness through structured test strategy, CI/CD quality gates, and cross-functional collaboration. Hands-on across Java, .NET, Node.js, Playwright, Jest, Selenium, SQL, and cloud-native delivery workflows. Also brings transferable business skills in client relationship management, sales and business development, presentations, training, and marketing."
+        "summary": "Client-facing professional who pairs consultative sales, client relationship management, and digital marketing strengths with a technical background as a QA and software engineering lead with deep full-stack experience across enterprise modernization, API delivery, and regulated healthcare systems. Proven success driving automation-first quality practices, improving defect prevention, and strengthening release readiness through structured test strategy, CI/CD quality gates, and cross-functional collaboration. Hands-on across Java, .NET, Node.js, Playwright, Jest, Selenium, SQL, and cloud-native delivery workflows."
     },
     "skills": [
         {
             "category": "Transferable & Business Skills",
             "items": [
+                "Consultative Sales",
                 "Client Relationship Management",
-                "CRM Implementation & Management",
-                "Sales & Business Development",
-                "Lead Generation & Outreach",
+                "CRM Pipeline Management & Follow-Up",
+                "Lead Generation & Prospecting",
+                "Social Media & Digital Marketing",
+                "Content Creation",
+                "AI Marketing",
+                "AI-Assisted Content Creation",
+                "AI Marketing Platforms (Pagewheel)",
+                "Marketing Automation",
                 "Email Marketing",
-                "Social Media Marketing",
+                "Marketing Analytics",
                 "Client Presentations",
-                "Customer Onboarding & Training",
-                "Small Business Consulting",
-                "Requirements Gathering & Scoping",
-                "Business Process Improvement",
-                "Technical Documentation"
+                "Negotiation",
+                "Customer Experience",
+                "Needs Assessment",
+                "Persuasive Communication",
+                "Goal Attainment",
+                "Customer Onboarding & Training"
+            ]
+        },
+        {
+            "category": "Business Strategy & AI",
+            "items": [
+                "Business Strategy",
+                "AI Strategy & Adoption",
+                "Data-Driven Decision Making",
+                "Business Analytics",
+                "Digital Transformation",
+                "Change Management",
+                "Project Management",
+                "Financial Analysis"
             ]
         },
         {
