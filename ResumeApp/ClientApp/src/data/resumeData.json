@@ -22,7 +22,7 @@
                 "Content Creation",
                 "AI Marketing",
                 "AI-Assisted Content Creation",
-                "AI Marketing Platforms (Pagewheel)",
+                "Digital Product & Lead Magnet Creation",
                 "Marketing Automation",
                 "Email Marketing",
                 "Marketing Analytics",
@@ -182,7 +182,8 @@
                 "Troubleshoot defects and production issues affecting application reliability, usability, and performance.",
                 "Work with stakeholders to define requirements, identify risks, and scope technical solutions.",
                 "Support quality improvements through structured testing, technical review, and issue resolution.",
-                "Implement tests into development workflow using Playwright and Jest."
+                "Implement tests into development workflow using Playwright and Jest.",
+                "Build and enable AI marketing features for marketing content and digital products."
             ],
             "technologies": [
                 "Playwright",
