@@ -170,20 +170,20 @@
         {
             "company": "Pagewheel",
             "position": "Full Stack Software Developer",
-            "duration": "March 2023 – Present (Contract)",
+            "duration": "March 2023 – October 2026 (Contract)",
             "location": "Remote",
             "responsibilities": [
-                "Develop AI-powered bot functionality and integrate it into the broader software platform.",
-                "Build and maintain full-stack functionality supporting platform workflows and user-facing capabilities.",
-                "Coordinate frontend, backend, API, and database changes required for platform integrations.",
-                "Develop and validate application functionality across multiple system layers.",
-                "Perform QA testing to identify defects, trace root causes, and implement fixes to stabilize system performance.",
+                "Developed AI-powered bot functionality and integrated it into the broader software platform.",
+                "Built and maintained full-stack functionality supporting platform workflows and user-facing capabilities.",
+                "Coordinated frontend, backend, API, and database changes required for platform integrations.",
+                "Developed and validated application functionality across multiple system layers.",
+                "Performed QA testing to identify defects, trace root causes, and implement fixes to stabilize system performance.",
                 "Established practical quality gates for new features, including regression, API, and integration validation before release.",
-                "Troubleshoot defects and production issues affecting application reliability, usability, and performance.",
-                "Work with stakeholders to define requirements, identify risks, and scope technical solutions.",
-                "Support quality improvements through structured testing, technical review, and issue resolution.",
-                "Implement tests into development workflow using Playwright and Jest.",
-                "Build and enable AI marketing features for marketing content and digital products."
+                "Troubleshot defects and production issues affecting application reliability, usability, and performance.",
+                "Worked with stakeholders to define requirements, identify risks, and scope technical solutions.",
+                "Supported quality improvements through structured testing, technical review, and issue resolution.",
+                "Implemented tests into development workflow using Playwright and Jest.",
+                "Built and enabled AI marketing features for marketing content and digital products."
             ],
             "technologies": [
                 "Playwright",
