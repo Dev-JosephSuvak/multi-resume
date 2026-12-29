@@ -4,10 +4,10 @@
 @font-face { font-family: "Lato"; src: url("fonts/Lato-BoldItalic.ttf") format("truetype"); font-weight: 700; font-style: italic; }
 
 :root {
-  --accent: #1f4e79;
-  --text: #1d1d1f;
-  --muted: #4a4f55;
-  --rule: #c9d3de;
+  --accent: #000000;
+  --text: #000000;
+  --muted: #000000;
+  --rule: #000000;
 }
 
 @page { size: Letter; margin: 0.5in 0.6in 0.45in 0.6in; }
