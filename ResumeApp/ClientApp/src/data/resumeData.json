@@ -27,7 +27,22 @@
                 "Scrum",
                 "Jira",
                 "Azure DevOps (ADO)",
-                "Confluence"
+                "Confluence",
+                "Requirements Gathering & Scoping",
+                "Technical Documentation",
+                "Technical Training & Staff Enablement",
+                "Client Presentations & Stakeholder Communication",
+                "Technical Support & Troubleshooting",
+                "Managed IT Services",
+                "Managed Business Software",
+                "CRM Implementation",
+                "Online Booking & Appointment Reminders",
+                "Forms & Surveys",
+                "Email Marketing & Outreach Automation",
+                "Lead Generation",
+                "Help Desk & Remote IT Support",
+                "Cybersecurity Best Practices",
+                "Ongoing Maintenance & Support"
             ]
         },
         {
@@ -45,7 +60,10 @@
                 "SQL",
                 "REST API Validation",
                 "Service to Service Communication (REST / SOAP / gRPC)",
-                "Data Validation & ETL Testing"
+                "Data Validation & ETL Testing",
+                "End-to-End Testing",
+                "Behavior-Driven Development (BDD)",
+                "Test Data Management"
             ]
         },
         {
@@ -79,7 +97,16 @@
                 "PostgreSQL",
                 "Microservices",
                 "Application Modernization",
-                "Cloud Computing (AWS / GCP / Azure)"
+                "Cloud Computing (AWS / GCP / Azure)",
+                "Custom Software Development",
+                "System Integration",
+                "API Design & Development",
+                "Data Integration & ETL",
+                "ERP Integration",
+                "Legacy System Migration",
+                "AI Integration & Automation",
+                "Workflow & Business Process Automation",
+                "End-to-End Deployment"
             ]
         },
         {
