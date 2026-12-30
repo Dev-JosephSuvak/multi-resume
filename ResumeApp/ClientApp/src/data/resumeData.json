@@ -1,18 +1,55 @@
 {
     "personalInfo": {
         "name": "R. Joseph Suvak, Jr., MSITM, MBA",
-        "title": "QA & Full-Stack Software Engineering Lead",
+        "title": "QA & Software Engineering Lead",
         "email": "rjsuvakjr@gmail.com",
         "phone": "936-445-8449",
         "linkedIn": "linkedin.com/in/joseph-suvak-msitm",
         "gitHub": "github.com/dev-JosephSuvak",
         "calendly": "https://calendly.com/rjsuvakjr/interview",
         "location": "East Texas (Houston / Austin / Dallas) | Remote",
-        "summary": "QA and software engineering lead with deep full-stack experience across enterprise modernization, API delivery, and regulated healthcare systems. Proven success driving automation-first quality practices, improving defect prevention, and strengthening release readiness through structured test strategy, CI/CD quality gates, and cross-functional collaboration. Hands-on across Java, .NET, Node.js, Playwright, Jest, Selenium, SQL, and cloud-native delivery workflows."
+        "summary": "Client-facing professional who pairs consultative sales, client relationship management, and digital marketing strengths with a technical background as a QA and software engineering lead with deep full-stack experience across enterprise modernization, API delivery, and regulated healthcare systems. Proven success driving automation-first quality practices, improving defect prevention, and strengthening release readiness through structured test strategy, CI/CD quality gates, and cross-functional collaboration. Hands-on across Java, .NET, Node.js, Playwright, Jest, Selenium, SQL, and cloud-native delivery workflows."
     },
     "skills": [
         {
-            "category": "Core Skills",
+            "category": "Transferable & Business Skills",
+            "items": [
+                "Consultative Sales",
+                "Client Relationship Management",
+                "CRM Pipeline Management & Follow-Up",
+                "Lead Generation & Prospecting",
+                "Social Media & Digital Marketing",
+                "Content Creation",
+                "AI Marketing",
+                "AI-Assisted Content Creation",
+                "Digital Product & Lead Magnet Creation",
+                "Marketing Automation",
+                "Email Marketing",
+                "Marketing Analytics",
+                "Client Presentations",
+                "Negotiation",
+                "Customer Experience",
+                "Needs Assessment",
+                "Persuasive Communication",
+                "Goal Attainment",
+                "Customer Onboarding & Training"
+            ]
+        },
+        {
+            "category": "Business Strategy & AI",
+            "items": [
+                "Business Strategy",
+                "AI Strategy & Adoption",
+                "Data-Driven Decision Making",
+                "Business Analytics",
+                "Digital Transformation",
+                "Change Management",
+                "Project Management",
+                "Financial Analysis"
+            ]
+        },
+        {
+            "category": "QA Leadership & Delivery",
             "items": [
                 "QA Strategy & Roadmaps",
                 "Test Planning & Estimation",
@@ -45,7 +82,10 @@
                 "SQL",
                 "REST API Validation",
                 "Service to Service Communication (REST / SOAP / gRPC)",
-                "Data Validation & ETL Testing"
+                "Data Validation & ETL Testing",
+                "End-to-End Testing",
+                "Behavior-Driven Development (BDD)",
+                "Test Data Management"
             ]
         },
         {
@@ -61,6 +101,7 @@
                 "TypeScript",
                 "JavaScript",
                 "Node.js",
+                "Express",
                 "React",
                 "Angular",
                 "Vue.js",
@@ -68,18 +109,25 @@
                 "Next.js",
                 "Nuxt.js",
                 "Ember.js",
-                "Node.js",
-                "Express",
+                "Flask",
                 "Maven",
                 "NuGet",
-                "Flask",
                 "HTML5 / CSS / JavaScript",
                 "SQL Server",
                 "DB2",
                 "PostgreSQL",
                 "Microservices",
                 "Application Modernization",
-                "Cloud Computing (AWS / GCP / Azure)"
+                "Cloud Computing (AWS / GCP / Azure)",
+                "Custom Software Development",
+                "System Integration",
+                "API Design & Development",
+                "Data Integration & ETL",
+                "ERP Integration",
+                "Legacy System Migration",
+                "AI Integration & Automation",
+                "Workflow & Business Process Automation",
+                "Technical Support & Troubleshooting"
             ]
         },
         {
@@ -94,13 +142,12 @@
                 "IntelliJ",
                 "Visual Studio",
                 "Azure",
-                "Google Cloud Platform (GCP)",
+                "Google Cloud",
                 "Google Analytics",
+                "Visio",
                 "AWS",
                 "WebSphere",
                 "OpenShift",
-                "Visio",
-                "ServiceNow",
                 "Azure DevOps",
                 "TFS",
                 "Jira",
@@ -114,14 +161,15 @@
                 "Kubernetes",
                 "Maven",
                 "NuGet",
-                "PrismaDB"
+                "PrismaDB",
+                "Cybersecurity Best Practices"
             ]
         }
     ],
     "experiences": [
         {
             "company": "Pagewheel",
-            "position": "Full Stack AI Software Developer",
+            "position": "Full Stack Software Developer",
             "duration": "March 2023 – Present (Contract)",
             "location": "Remote",
             "responsibilities": [
@@ -134,7 +182,8 @@
                 "Troubleshoot defects and production issues affecting application reliability, usability, and performance.",
                 "Work with stakeholders to define requirements, identify risks, and scope technical solutions.",
                 "Support quality improvements through structured testing, technical review, and issue resolution.",
-                "Implement tests into development workflow using Playwright and Jest."
+                "Implement tests into development workflow using Playwright and Jest.",
+                "Build and enable AI marketing features for marketing content and digital products."
             ],
             "technologies": [
                 "Playwright",
@@ -262,27 +311,26 @@
             "duration": "Completed 2025"
         },
         {
+            "duration": "Completed 2020",
             "institution": "Western Governors University",
             "degree": "Master of Science",
-            "field": "Information Technology Management",
-            "duration": "Completed 2020"
+            "field": "Information Technology Management"
         },
         {
-            "institution": "Western Governors University",
+            "duration": "Completed 2019",
             "degree": "Bachelor of Science",
             "field": "Business Information Technology Management",
-            "duration": "Completed 2019"
+            "institution": "Western Governors University"
         },
         {
-            "institution": "Vanderbilt University",
             "degree": "Professional Course",
             "field": "Full-Stack Web Development Bootcamp",
-            "duration": "2021"
+            "duration": "2021",
+            "institution": "Vanderbilt University"
         }
     ],
     "projects": [
         {
-            "title": " (Personal Consulting for Marketing Startup) GPT-4 Integrated Marketing Content",
             "description": "Developed a GPT-4 powered content generation tool for a marketing startup, streamlining the content creation process.",
             "technologies": [
                 "Python",
@@ -307,11 +355,18 @@
                 "Setup monitoring and logging using Google Cloud's operations suite to track API usage and performance.",
                 "Implemented containerization using Docker for microservices.",
                 "Deployed microservices on Google Cloud Platform."
-            ]
+            ],
+            "title": " (Personal Consulting for Marketing Startup) GPT-4 Integrated Marketing Content"
         },
         {
-            "title": " (Personal Consulting for Railway Startup) Microservices for Railway-specifiic Asset Tracking System",
-            "description": "Created the microservices architecture for a railway asset tracking system utilizing Python, Flask, and PostgreSQL.",
+            "highlights": [
+                "Negotiated with stakeholders to gather requirements and define project scope.",
+                "Designed and implemented RESTful APIs for real-time asset tracking and management.",
+                "Developed a comprehensive testing strategy to ensure API reliability and performance.",
+                "Negotiated introductory pricing and managed deployment on multiple cloud platforms to determine cost-effectiveness.",
+                "Implemented containerization using Docker for microservices.",
+                "Deployed microservices on Google Cloud Platform."
+            ],
             "technologies": [
                 "Python",
                 "Flask",
@@ -320,18 +375,15 @@
                 "Postman",
                 "Pytest"
             ],
-            "highlights": [
-                "Negotiated with stakeholders to gather requirements and define project scope.",
-                "Designed and implemented RESTful APIs for real-time asset tracking and management.",
-                "Developed a comprehensive testing strategy to ensure API reliability and performance.",
-                "Negotiated introductory pricing and managed deployment on multiple cloud platforms to determine cost-effectiveness.",
-                "Implemented containerization using Docker for microservices.",
-                "Deployed microservices on Google Cloud Platform."
-            ]
+            "title": " (Personal Consulting for Railway Startup) Microservices for Railway-specifiic Asset Tracking System",
+            "description": "Created the microservices architecture for a railway asset tracking system utilizing Python, Flask, and PostgreSQL."
         },
         {
-            "title": "Mainframe Migration to Java-Based API",
-            "description": "Replaced COBOL-based system with modern API-driven architecture.",
+            "highlights": [
+                "Redesigned legacy COBOL ETL into a Java API and nightly SQL-based ETL jobs tailored to individual business needs.",
+                "Introduced data sanitization and duplication detection for customer records.",
+                "Established direct integration between MMNA and Salesforce systems."
+            ],
             "technologies": [
                 "Java",
                 "Spring Boot",
@@ -343,15 +395,15 @@
                 "Informatica",
                 "Jest"
             ],
-            "highlights": [
-                "Redesigned legacy COBOL ETL into a Java API and nightly SQL-based ETL jobs tailored to individual business needs.",
-                "Introduced data sanitization and duplication detection for customer records.",
-                "Established direct integration between MMNA and Salesforce systems."
-            ]
+            "description": "Replaced COBOL-based system with modern API-driven architecture.",
+            "title": "Mainframe Migration to Java-Based API"
         },
         {
+            "highlights": [
+                "Built network device scanning prototype with UDP endpoint integration.",
+                "Project would achieve ~$19M in potential savings vs $1.3M implementation cost."
+            ],
             "title": "Mobile Barcode Scanner – Coding for Caregivers",
-            "description": "As part of an internal cross-company project to reduce nurse workflow costs & performancethrough custom iOS-compatible barcode solution to update ServiceNow with asset information.",
             "technologies": [
                 "C#",
                 ".NET",
@@ -361,13 +413,9 @@
                 "Mobile",
                 "Selenium"
             ],
-            "highlights": [
-                "Built network device scanning prototype with UDP endpoint integration.",
-                "Project would achieve ~$19M in potential savings vs $1.3M implementation cost."
-            ]
+            "description": "As part of an internal cross-company project to reduce nurse workflow costs & performancethrough custom iOS-compatible barcode solution to update ServiceNow with asset information."
         },
         {
-            "title": "Insurance Card Web Scraping",
             "description": "AI-powered image parser to pre-fill patient insurance data.",
             "technologies": [
                 "Python",
@@ -381,6 +429,7 @@
                 "Azure Functions",
                 "Jest"
             ],
+            "title": "Insurance Card Web Scraping",
             "highlights": [
                 "Automated image parsing validation across 6 models using runtime scripts.",
                 "Aided in delivering solution 1 month ahead of schedule through enhanced coordination and collaboration."
